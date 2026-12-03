@@ -1310,6 +1310,7 @@ export const ROOMS = [
      · kind:'dorm' —— 主题宿舍 */
   { theme: 'tsarPalace', name: '行宫一隅', tag: '行宫一隅', inHub: false, hasRig: false,
     kind: 'dorm', sortId: 2001,   // ★ 2026-11-01：新上线排最前（游戏内 136，这里抬到会客室 1001+ 之上）
+    sortId: 136,
     desc: '依照干员冻河的描述复原的乌萨斯皇室行宫风格房间。他的童年曾在相似的居所中度过，最大的区别可能在于，那个房间的窗外，有片一望无际的苹果林。' },
 
   /* ★★ 2026-11-01 新增：“并肩之人”（furni_set_talulahCabin）—— inHub:false（走廊门位固定 6 个，新房间走 Tab 面板）
@@ -1318,6 +1319,7 @@ export const ROOMS = [
      · kind:'dorm' —— 主题宿舍 */
   { theme: 'talulahCabin', name: '“并肩之人”', tag: '并肩之人', inHub: false, hasRig: false,
     kind: 'dorm', sortId: 2002,   // ★ 2026-11-01：新上线排最前（游戏内 137）
+    sortId: 137,
     bgm: 'bgm_talulahCabin.mp3',  // ★ 彩蛋：act55side 片尾曲 m_sys2（剧情结束后的主界面 BGM）
     desc: '根据整合运动在乌卡边境农庄的据点复原出的房间。他们曾在这里度过了一个严苛的冬天，不过好在，这里的人心中拥有火焰——而它足够炽热，也足够明亮。' },
 
@@ -1327,6 +1329,7 @@ export const ROOMS = [
      · kind:'dorm' —— 主题宿舍 */
   { theme: 'mfsRoom', name: '梦途休憩小屋', tag: '梦途休憩小屋', inHub: false, hasRig: false,
     kind: 'dorm',
+    sortId: 138,
     desc: '根据莫菲丝描述复现的她打造的梦境小憩房间，所有装饰都按照她的喜好布置。至于别人的看法？她才不在意。' },
 
   /* ★ 会客室 = 第 7 间，是网站的初始场地。

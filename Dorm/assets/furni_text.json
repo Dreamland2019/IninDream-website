@@ -1,7 +1,7 @@
 {
  "_what": "家具中文名 + 官方描述 + 尺寸/类型/位置（来自 building_data.json → customData.furnitures）",
  "_gen": "由 3D渲染\\tools\\_fk_export_furni_text.cjs 生成 —— 改完房间 GLB 后重跑一次即可",
- "_time": "2026/12/3 13:28:09",
+ "_time": "2026/12/3 14:00:05",
  "_fields": "furniId: [name, description, width(格), depth(格), height(格), type, location]",
  "furniM_amiya_carpet_01": [
   "石砖地毯",
