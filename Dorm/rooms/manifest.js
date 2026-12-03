@@ -1321,6 +1321,14 @@ export const ROOMS = [
     bgm: 'bgm_talulahCabin.mp3',  // ★ 彩蛋：act55side 片尾曲 m_sys2（剧情结束后的主界面 BGM）
     desc: '根据整合运动在乌卡边境农庄的据点复原出的房间。他们曾在这里度过了一个严苛的冬天，不过好在，这里的人心中拥有火焰——而它足够炽热，也足够明亮。' },
 
+  /* ★★ 2026-12-03 新增：梦途休憩小屋（furni_set_mfsRoom）—— inHub:false（走廊门位固定 6 个，新房间走 Tab 面板）
+     · 预览图：arts\shop\furngroup\（商店宣传卡，480×296）
+     · hasRig:false —— 没做 rooms\_rig 旧光照回退版
+     · kind:'dorm' —— 主题宿舍 */
+  { theme: 'mfsRoom', name: '梦途休憩小屋', tag: '梦途休憩小屋', inHub: false, hasRig: false,
+    kind: 'dorm',
+    desc: '根据莫菲丝描述复现的她打造的梦境小憩房间，所有装饰都按照她的喜好布置。至于别人的看法？她才不在意。' },
+
   /* ★ 会客室 = 第 7 间，是网站的初始场地。
        inHub:false —— 走廊尽头那扇走的是 hub.html 里单独的 END_DOOR，
        不是 DOORS 数组那 6 个门位（塞进去会让 DOOR_THEME 下标全部错位）。
